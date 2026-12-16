@@ -1,0 +1,6 @@
+{
+  "name": "خطوة — متجر الأحذية في الجزائر",
+  "description": "متجر إلكتروني لبيع الأحذية في الجزائر مع توصيل لجميع الولايات الـ 69 للمكتب أو المنزل والدفع عند الاستلام، جاهز للاستضافة المجانية على GitHub Pages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
